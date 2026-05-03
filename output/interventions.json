@@ -1,0 +1,83 @@
+[
+  {
+    "user_id": "u_001",
+    "risk_tier": "medium",
+    "intervention_type": "deposit_limit_prompt",
+    "triggering_patterns": [
+      "martingale",
+      "revenge_trading"
+    ],
+    "evidence_summary": "User employs martingale strategy with stake escalation 1.96x and revenge trading, indicating potential for escalating losses.",
+    "recommended_action": "Prompt user to set or lower a deposit limit to curb escalating stakes."
+  },
+  {
+    "user_id": "u_002",
+    "risk_tier": "low",
+    "intervention_type": "soft_nudge",
+    "triggering_patterns": [
+      "revenge_trading"
+    ],
+    "evidence_summary": "Low risk score but negative net balance and revenge trading pattern suggest need for gentle reminder.",
+    "recommended_action": "Send a gentle in-app reminder to review trading activity and consider risk management."
+  },
+  {
+    "user_id": "u_003",
+    "risk_tier": "low",
+    "intervention_type": "soft_nudge",
+    "triggering_patterns": [],
+    "evidence_summary": "Very low risk score with no risky patterns; minimal intervention needed.",
+    "recommended_action": "Send a friendly reminder to review trading habits."
+  },
+  {
+    "user_id": "u_004",
+    "risk_tier": "medium",
+    "intervention_type": "deposit_limit_prompt",
+    "triggering_patterns": [
+      "news_chasing",
+      "revenge_trading"
+    ],
+    "evidence_summary": "High trade frequency near news events and revenge trading indicate impulsive behavior.",
+    "recommended_action": "Encourage setting a deposit limit to reduce impulsive trades."
+  },
+  {
+    "user_id": "u_005",
+    "risk_tier": "medium",
+    "intervention_type": "deposit_limit_prompt",
+    "triggering_patterns": [
+      "martingale"
+    ],
+    "evidence_summary": "Martingale strategy with moderate stake escalation and positive net balance but risk of future losses.",
+    "recommended_action": "Suggest a deposit limit to prevent potential large losses."
+  },
+  {
+    "user_id": "u_006",
+    "risk_tier": "low",
+    "intervention_type": "soft_nudge",
+    "triggering_patterns": [
+      "insufficient_evidence"
+    ],
+    "evidence_summary": "Low risk score but long losing streak and negative net balance; no clear risky pattern.",
+    "recommended_action": "Gentle reminder to review trading strategy."
+  },
+  {
+    "user_id": "u_007",
+    "risk_tier": "low",
+    "intervention_type": "soft_nudge",
+    "triggering_patterns": [
+      "insufficient_evidence"
+    ],
+    "evidence_summary": "Low risk score with positive net balance; minimal intervention required.",
+    "recommended_action": "Friendly reminder to maintain healthy trading habits."
+  },
+  {
+    "user_id": "u_008",
+    "risk_tier": "medium",
+    "intervention_type": "deposit_limit_prompt",
+    "triggering_patterns": [
+      "revenge_trading",
+      "news_chasing"
+    ],
+    "evidence_summary": "Combination of revenge trading and news chasing with negative net balance signals impulsive risk-taking.",
+    "recommended_action": "Recommend setting a deposit limit to mitigate further losses."
+  }
+]

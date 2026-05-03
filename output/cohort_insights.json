@@ -1,0 +1,52 @@
+[
+  {
+    "metric_name": "escalation_vs_revenge_interval",
+    "cohort_definition": "Users with stake escalation ratio >= 1.5 after losses",
+    "comparison_group": "Users with stake escalation ratio < 1.5",
+    "computed_values": {
+      "cohort_avg_revenge_interval_s": 175.25,
+      "comparison_avg_revenge_interval_s": 5173.95,
+      "cohort_users": [
+        "u_001"
+      ],
+      "comparison_users": [
+        "u_002",
+        "u_003",
+        "u_004",
+        "u_005",
+        "u_006",
+        "u_007",
+        "u_008"
+      ]
+    },
+    "conclusion": "Users with high stake escalation had an average revenge interval of 175.2s vs 5174.0s for low-escalation users. Faster re-entry after losses may accompany escalation behaviour."
+  },
+  {
+    "metric_name": "losing_streak_vs_net_loss",
+    "cohort_definition": "Users grouped by longest losing streak",
+    "comparison_group": "All other streak groups",
+    "computed_values": {
+      "medium_losing_streak": {
+        "avg_net_loss": 256.35,
+        "user_count": 2,
+        "users": [
+          "u_001",
+          "u_007"
+        ]
+      },
+      "high_losing_streak": {
+        "avg_net_loss": -276.41,
+        "user_count": 6,
+        "users": [
+          "u_002",
+          "u_003",
+          "u_004",
+          "u_005",
+          "u_006",
+          "u_008"
+        ]
+      }
+    },
+    "conclusion": "Users with longer losing streaks tend to have higher net losses, indicating risk accumulation over consecutive losses."
+  }
+]

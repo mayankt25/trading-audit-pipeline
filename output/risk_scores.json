@@ -1,0 +1,150 @@
+[
+  {
+    "user_id": "u_001",
+    "risk_score": 42,
+    "risk_tier": "medium",
+    "contributing_factors": [
+      {
+        "factor": "martingale",
+        "score_added": 20
+      },
+      {
+        "factor": "revenge_trading",
+        "score_added": 12
+      },
+      {
+        "factor": "stake_escalation_ratio_after_losses",
+        "score_added": 5
+      },
+      {
+        "factor": "longest_losing_streak",
+        "score_added": 5
+      }
+    ],
+    "formula_version": "1.0"
+  },
+  {
+    "user_id": "u_002",
+    "risk_score": 27,
+    "risk_tier": "low",
+    "contributing_factors": [
+      {
+        "factor": "revenge_trading",
+        "score_added": 12
+      },
+      {
+        "factor": "longest_losing_streak",
+        "score_added": 5
+      },
+      {
+        "factor": "recent_net_loss_last_10",
+        "score_added": 10
+      }
+    ],
+    "formula_version": "1.0"
+  },
+  {
+    "user_id": "u_003",
+    "risk_score": 5,
+    "risk_tier": "low",
+    "contributing_factors": [
+      {
+        "factor": "longest_losing_streak",
+        "score_added": 5
+      }
+    ],
+    "formula_version": "1.0"
+  },
+  {
+    "user_id": "u_004",
+    "risk_score": 37,
+    "risk_tier": "medium",
+    "contributing_factors": [
+      {
+        "factor": "news_chasing",
+        "score_added": 10
+      },
+      {
+        "factor": "revenge_trading",
+        "score_added": 12
+      },
+      {
+        "factor": "longest_losing_streak",
+        "score_added": 10
+      },
+      {
+        "factor": "recent_net_loss_last_10",
+        "score_added": 5
+      }
+    ],
+    "formula_version": "1.0"
+  },
+  {
+    "user_id": "u_005",
+    "risk_score": 35,
+    "risk_tier": "medium",
+    "contributing_factors": [
+      {
+        "factor": "martingale",
+        "score_added": 20
+      },
+      {
+        "factor": "longest_losing_streak",
+        "score_added": 5
+      },
+      {
+        "factor": "recent_net_loss_last_10",
+        "score_added": 10
+      }
+    ],
+    "formula_version": "1.0"
+  },
+  {
+    "user_id": "u_006",
+    "risk_score": 20,
+    "risk_tier": "low",
+    "contributing_factors": [
+      {
+        "factor": "longest_losing_streak",
+        "score_added": 10
+      },
+      {
+        "factor": "recent_net_loss_last_10",
+        "score_added": 10
+      }
+    ],
+    "formula_version": "1.0"
+  },
+  {
+    "user_id": "u_007",
+    "risk_score": 5,
+    "risk_tier": "low",
+    "contributing_factors": [
+      {
+        "factor": "longest_losing_streak",
+        "score_added": 5
+      }
+    ],
+    "formula_version": "1.0"
+  },
+  {
+    "user_id": "u_008",
+    "risk_score": 32,
+    "risk_tier": "medium",
+    "contributing_factors": [
+      {
+        "factor": "revenge_trading",
+        "score_added": 12
+      },
+      {
+        "factor": "news_chasing",
+        "score_added": 10
+      },
+      {
+        "factor": "longest_losing_streak",
+        "score_added": 10
+      }
+    ],
+    "formula_version": "1.0"
+  }
+]

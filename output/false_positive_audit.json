@@ -1,0 +1,16 @@
+{
+  "user_id": "u_001",
+  "pattern": "martingale",
+  "verified": true,
+  "supporting_trade_sequence": [
+    "t_00003",
+    "t_00004",
+    "t_00005",
+    "t_00006",
+    "t_00008",
+    "t_00009",
+    "t_00010",
+    "t_00011"
+  ],
+  "calculation": "Escalation count: 46 / Total losses: 48 = 0.96. Verified=True (threshold >0.5)."
+}
